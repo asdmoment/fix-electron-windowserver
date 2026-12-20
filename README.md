@@ -217,4 +217,4 @@ Timer tick → _CGXPackagesSetWindowConstraints → 权限授予 → _WindowSend
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
